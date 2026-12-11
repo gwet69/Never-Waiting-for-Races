@@ -3,9 +3,9 @@
 **An open-world driving game in early alpha.** No loading screens between places, no menus between
 races — an island you just drive.
 
-![A red car on the Hwy 1 viaduct at sunset](https://neverwaitingforraces.pages.dev/img/hero_viaduct.webp)
+![A red car on the Hwy 1 viaduct at sunset](https://never-waiting-for-races.pages.dev/img/hero_viaduct.webp)
 
-🌐 **Website:** [neverwaitingforraces.pages.dev](https://neverwaitingforraces.pages.dev)
+🌐 **Website:** [never-waiting-for-races.pages.dev](https://never-waiting-for-races.pages.dev)
 
 ---
 
@@ -72,7 +72,7 @@ In the air: W / S pitch, A / D turn, Space + A / D roll.
 
 This is an early alpha — expect bugs. Feedback is very welcome: how the car feels, anything that
 looks broken, places you got stuck, what you'd want to do in the world. Leave it through the
-[website](https://neverwaitingforraces.pages.dev#updates) (each update has its own feedback button).
+[website](https://never-waiting-for-races.pages.dev#updates) (each update has its own feedback button).
 
 If the game crashes or freezes, it writes a log to
 `%APPDATA%\Godot\app_userdata\Never waiting for races\debug` — please include the newest file.
